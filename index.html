@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gang Sheet Builder</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Left Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-content">
+            <nav class="sidebar-nav">
+                <a href="#home" class="nav-item active" data-page="home">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                    </svg>
+                    <span>Home</span>
+                </a>
+                <a href="#name-numbers" class="nav-item" data-page="name-numbers">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 6L9 17l-5-5"></path>
+                    </svg>
+                    <span>Name And Numbers</span>
+                </a>
+                <a href="#uploads" class="nav-item" data-page="uploads">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="17 8 12 3 7 8"></polyline>
+                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                    <span>Uploads</span>
+                </a>
+                <a href="#gallery" class="nav-item" data-page="gallery">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                        <polyline points="21 15 16 10 5 21"></polyline>
+                    </svg>
+                    <span>Gallery</span>
+                </a>
+                <a href="#canva" class="nav-item" data-page="canva">
+                    <div class="canva-logo">
+                        <svg viewBox="0 0 24 24" fill="url(#canvaGradient)">
+                            <defs>
+                                <linearGradient id="canvaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#00C4CC;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#0066FF;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <text x="12" y="16" font-size="12" fill="white" text-anchor="middle" font-weight="bold">C</text>
+                        </svg>
+                    </div>
+                    <span>Canva</span>
+                </a>
+                <a href="#settings" class="nav-item" data-page="settings">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <path d="M12 1v6m0 6v6m9-9h-6m-6 0H3"></path>
+                    </svg>
+                    <span>Settings</span>
+                </a>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <div class="language-selector">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30'%3E%3CclipPath id='s'%3E%3Cpath d='M0,0 v30 h60 v-30 z'/%3E%3C/clipPath%3E%3CclipPath id='t'%3E%3Cpath d='M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z'/%3E%3C/clipPath%3E%3Cg clip-path='url(%23s)'%3E%3Cpath d='M0,0 v30 h60 v-30 z' fill='%23002369'/%3E%3Cpath d='M0,0 L60,30 M60,0 L0,30' stroke='%23fff' stroke-width='0.6'/%3E%3Cpath d='M0,0 L60,30 M60,0 L0,30' stroke='%23C8102E' stroke-width='4' clip-path='url(%23t)'/%3E%3Cpath d='M30,0 v30 M0,15 h60' stroke='%23fff' stroke-width='1'/%3E%3Cpath d='M30,0 v30 M0,15 h60' stroke='%23C8102E' stroke-width='2.4'/%3E%3C/g%3E%3C/svg%3E" alt="EN" class="flag-icon">
+                    <span>EN</span>
+                </div>
+                <div class="powered-by">
+                    <span>Powered by Drip Apps</span>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle" id="mobileMenuToggle" onclick="toggleSidebar()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+    </button>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <!-- Top Navbar -->
+        <nav class="top-navbar">
+            <div class="navbar-left">
+                <div class="quantity-selector">
+                    <label>Quantity:</label>
+                    <div class="quantity-input-wrapper">
+                        <input type="number" id="quantityInput" value="1" min="1" class="quantity-input">
+                        <div class="quantity-arrows">
+                            <button class="quantity-btn up" onclick="adjustQuantity(1)">▲</button>
+                            <button class="quantity-btn down" onclick="adjustQuantity(-1)">▼</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn-back" onclick="goBack()">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                    <span>Back</span>
+                </button>
+                <button class="btn-close" onclick="closeApp()">Close</button>
+            </div>
+            
+            <div class="navbar-right">
+                <div class="price-display">
+                    <label>Price:</label>
+                    <span class="price-value" id="priceValue">$22.00 USD</span>
+                </div>
+                <div class="separator"></div>
+                <div class="user-profile">
+                    <div class="user-avatar">UN</div>
+                    <div class="user-info">
+                        <div class="user-name">Unknown</div>
+                        <a href="#" class="sign-in-link">Sign In</a>
+                    </div>
+                    <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Page Content -->
+        <div class="page-container">
+            <!-- Home Page -->
+            <div id="home-page" class="page active">
+                <div class="home-layout">
+                    <!-- Left Panel -->
+                    <div class="left-panel">
+                        <div class="upload-section">
+                            <div class="upload-area" id="uploadArea">
+                                <svg class="upload-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="17 8 12 3 7 8"></polyline>
+                                    <line x1="12" y1="3" x2="12" y2="15"></line>
+                                </svg>
+                                <p class="upload-text">Drag & drop images here</p>
+                                <p class="upload-subtext">or</p>
+                                <button class="btn-upload" onclick="document.getElementById('fileInput').click()">
+                                    Upload Image(s)
+                                </button>
+                                <input type="file" id="fileInput" multiple accept=".png,.jpg,.jpeg,.ai,.eps,.pdf,.webp" style="display: none;">
+                                <p class="upload-info">Supported: PNG, JPG, JPEG, AI, EPS, PDF, WEBP</p>
+                                <p class="upload-info">Min size: 300 x 300px</p>
+                            </div>
+                            
+                            <button class="btn-add-text" onclick="openTextEditor()">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 20h16"></path>
+                                    <path d="M6 4v16"></path>
+                                    <path d="M18 4v16"></path>
+                                </svg>
+                                <span>Add Text</span>
+                            </button>
+                        </div>
+                        
+                        <div class="canvas-preview">
+                            <div class="canvas-placeholder" id="canvasPlaceholder">
+                                <p>Select an object to edit.</p>
+                            </div>
+                            <canvas id="mainCanvas" style="display: none;"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Right Panel - Auto Build Modal -->
+                    <div class="right-panel">
+                        <div class="auto-build-dialog">
+                            <h2 class="dialog-title">Auto Build - Upload Multiple Images At Once</h2>
+                            
+                            <div class="build-options">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="artboardMargin" checked>
+                                    <span>With Artboard Margin</span>
+                                    <input type="number" id="artboardMarginValue" value="0.125" step="0.001" min="0" class="margin-input"> in
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="imageMargin" checked>
+                                    <span>With Image Margin</span>
+                                    <input type="number" id="imageMarginValue" value="0.125" step="0.001" min="0" class="margin-input"> in
+                                </label>
+                            </div>
+
+                            <div class="image-preview-section" id="imagePreviewSection">
+                                <div class="empty-state" id="emptyState">
+                                    <button class="upload-option-btn" onclick="document.getElementById('fileInput').click()">
+                                        Upload Image(s)
+                                    </button>
+                                    <button class="upload-option-btn" onclick="openMyImages()">
+                                        From My Images
+                                    </button>
+                                    <button class="upload-option-btn" onclick="openGallery()">
+                                        From Gallery
+                                    </button>
+                                </div>
+                                <div class="image-list" id="imageList"></div>
+                            </div>
+
+                            <button class="btn-apply" onclick="applyAutoBuild()">Apply</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Name And Numbers Page -->
+            <div id="name-numbers-page" class="page">
+                <div class="name-numbers-container">
+                    <h1 class="page-title">Name And Numbers</h1>
+                    <div class="action-buttons">
+                        <button class="btn-action" onclick="addNames()">Add Names</button>
+                        <button class="btn-action" onclick="addNumbers()">Add Numbers</button>
+                        <button class="btn-action-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="12" y1="8" x2="12" y2="16"></line>
+                                <line x1="8" y1="12" x2="16" y2="12"></line>
+                            </svg>
+                        </button>
+                    </div>
+                    <button class="btn-confirm" onclick="confirmNamesNumbers()">Confirm</button>
+                </div>
+            </div>
+
+            <!-- Uploads Page -->
+            <div id="uploads-page" class="page">
+                <div class="uploads-container">
+                    <h1 class="page-title">My Uploads</h1>
+                    <div class="uploads-grid" id="uploadsGrid">
+                        <p class="empty-message">No uploads yet. Upload images to get started.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Page -->
+            <div id="gallery-page" class="page">
+                <div class="gallery-container">
+                    <h1 class="page-title">Gallery</h1>
+                    <div class="gallery-grid" id="galleryGrid">
+                        <p class="empty-message">Gallery is empty.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Canva Page -->
+            <div id="canva-page" class="page">
+                <div class="canva-container">
+                    <div class="canva-logo-large">
+                        <svg viewBox="0 0 100 100" fill="url(#canvaGradientLarge)">
+                            <defs>
+                                <linearGradient id="canvaGradientLarge" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#00C4CC;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#0066FF;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="50" cy="50" r="45"></circle>
+                            <text x="50" y="65" font-size="40" fill="white" text-anchor="middle" font-weight="bold">C</text>
+                        </svg>
+                    </div>
+                    <h2 class="canva-title">Canva wants to connect your account</h2>
+                    <button class="btn-connect" onclick="connectCanva()">Connect</button>
+                </div>
+            </div>
+
+            <!-- Settings Page -->
+            <div id="settings-page" class="page">
+                <div class="settings-container">
+                    <h1 class="page-title">Settings</h1>
+                    <div class="settings-content">
+                        <div class="setting-item">
+                            <label>Default Artboard Size</label>
+                            <input type="text" placeholder="11 x 8.5 inches">
+                        </div>
+                        <div class="setting-item">
+                            <label>Default Image Margin</label>
+                            <input type="number" value="0.125" step="0.001"> in
+                        </div>
+                        <div class="setting-item">
+                            <label>Default Font</label>
+                            <select>
+                                <option>Alfa Slab One</option>
+                                <option>Arial</option>
+                                <option>Helvetica</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Text Editor Modal -->
+    <div id="textEditorModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Add Text</h3>
+                <button class="modal-close" onclick="closeTextEditor()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="text-editor-controls">
+                    <input type="text" id="textInput" placeholder="Enter text..." class="text-input">
+                    <select id="fontSelect" class="font-select">
+                        <option>Alfa Slab One</option>
+                        <option>Arial</option>
+                        <option>Helvetica</option>
+                        <option>Times New Roman</option>
+                        <option>Courier New</option>
+                    </select>
+                    <div class="text-style-buttons">
+                        <button class="style-btn" id="boldBtn" onclick="toggleBold()">
+                            <strong>B</strong>
+                        </button>
+                        <button class="style-btn" id="italicBtn" onclick="toggleItalic()">
+                            <em>I</em>
+                        </button>
+                    </div>
+                    <input type="color" id="textColorPicker" value="#000000" class="color-picker">
+                </div>
+                <button class="btn-add-text-confirm" onclick="addTextToCanvas()">Add Text</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/canvas.js"></script>
+    <script src="js/upload.js"></script>
+    <script src="js/textEditor.js"></script>
+</body>
+</html>
